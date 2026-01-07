@@ -1,0 +1,5 @@
+env: dev
+
+db:
+  url: postgres://kliq_dev:kliq@2026@localhost:5432/onboarding_db?sslmode=disable
+  driver: postgres
